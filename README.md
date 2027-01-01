@@ -14,6 +14,26 @@ report can still be viewed together under one tab.
 Load an extraction once → tick the parsers that fit it → run them as background
 jobs → review every result (and every tool's HTML report) in a single place.
 
+This tool works if you already have things like UFADE, FTK Imager, iLeapp, 
+Crush Forensics, etc. already installed. You are tired jumping from shortcut
+to shortcut and searching through several folders for outputs and reports. 
+Just to put the results side by side. Here take and axiom portable report or 
+Iped results then execute dissect and reg ripper against the same data set 
+or ileapp or aleapp if a mobile device. Frankenstein will look at the output
+results from the open source tools and compare them to the Axiom portable case
+results and show where they have similar results. Then review those actual
+tool reports in Frankenstein to validate.
+
+So if you already have these tools installed on your pc. Once you're in 
+Frankenstein go to the tools section and hit locate under each tool and enter
+it's path. Frankenstein will run it if selected for analyzing.
+
+Find an artifact in the results and want to deep dive. Select that artifact
+and hit the crush button. If you already have crush forensics on your pc
+Crush forensics will then open up to the artifact you chose. Test it and 
+check Frankenstein for yourself. I give credit where it's do I just like 
+having a spot where I can review multiple results in one area.
+
 ## What's inside
 
 A single Flask + pywebview desktop app (`dfir_aio/`) that drives a library of
