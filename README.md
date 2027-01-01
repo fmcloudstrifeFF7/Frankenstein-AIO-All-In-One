@@ -31,7 +31,7 @@ it's path. Frankenstein will run it if selected for analyzing.
 Find an artifact in the results and want to deep dive. Select that artifact
 and hit the crush button. If you already have crush forensics on your pc
 Crush forensics will then open up to the artifact you chose. Test it and 
-check Frankenstein for yourself. I give credit where it's do I just like 
+check Frankenstein for yourself. I give credit where it's due I just like 
 having a spot where I can review multiple results in one area.
 
 ## What's inside
