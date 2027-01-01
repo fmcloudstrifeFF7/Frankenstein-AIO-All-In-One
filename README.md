@@ -90,10 +90,10 @@ Frankenstein AIO only brings together other people's open-source tools. All
 credit for the actual forensics belongs to their makers — Alexis Brignoni (LEAPP
 suite), the Volatility Foundation, Brian Carrier (Sleuth Kit), Fox-IT (Dissect),
 Willi Ballenthin (python-evtx), WithSecure (Chainsaw), SigmaHQ, Velocidex
-(Velociraptor), Christian Peter prosch88 (UFADE/ALEX), Christopher Tankelewicz
-(DFX), Magnet Forensics, and many more. Please look them up on GitHub and
-LinkedIn and support their work. Logo design by ChatGPT. See `CREDITS.md` for the
-full list.
+(Velociraptor), Christian Peter prosch88 (UFADE/ALEX), Katelyn Rogers Spectacular, 
+Charlie Rubisoff Bitlocker Keyfinder,and many more. Please look them up on GitHub 
+and LinkedIn and support their work. Logo design by ChatGPT. See `CREDITS.md` 
+for the full list.
 
 ## License
 
