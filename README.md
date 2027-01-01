@@ -6,7 +6,7 @@
 
 The purpose of this tool is to combine all of my favorite open-source forensic
 tools into one GUI, so I can load **one extraction**, check off **which tools I
-want to run** against it in one place, and look at **all of the results in one
+want to run** against one image or extraction, and look at **all of the results in one
 place**. I no longer have to open multiple tools from shortcuts scattered all
 over my PC and then sift through several separate tool reports — every tool's
 report can still be viewed together under one tab.
