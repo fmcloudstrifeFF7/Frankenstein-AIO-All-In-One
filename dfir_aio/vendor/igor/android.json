@@ -1,0 +1,2388 @@
+[
+ {
+  "platform": "android",
+  "name": "Apple Music",
+  "id": "com.apple.android.music",
+  "store_url": "https://play.google.com/store/apps/details?id=com.apple.android.music",
+  "container": "/data/com.apple.android.music/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "accounts.sqlitedb",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "bookkeeper.db",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Imgur",
+  "id": "com.imgur.mobile",
+  "store_url": "https://play.google.com/store/apps/details?id=com.imgur.mobile",
+  "container": "/data/com.imgur.mobile/",
+  "files": [
+   {
+    "path": "/cache/image_manager_disk_cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/cache/okhttpcache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/cache/videoplayer/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "imgur.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.imgur.mobile_preferences.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Dropbox",
+  "id": "com.dropbox.android",
+  "store_url": "https://play.google.com/store/apps/details?id=com.dropbox.android",
+  "container": "/data/com.dropbox.android/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "<User_ID>-db.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "<User_ID>-prefs.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "db.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "prefs.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "DropboxAccountPrefs.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "DropboxPersistentPrefs.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "LinkedIn",
+  "id": "com.linkedin.android",
+  "store_url": "https://play.google.com/store/apps/details?id=com.linkedin.android",
+  "container": "/data/com.linkedin.android/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "linkedin_messenger.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "linkedin.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "linkedin_search.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/sso/",
+    "name": "profile_pic.png",
+    "type": "PNG"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "linkedInPrefsName.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Flud Torrent",
+  "id": "com.delphicoder.flud",
+  "store_url": "https://play.google.com/store/apps/details?id=com.delphicoder.flud",
+  "container": "/data/com.delphicoder.flud/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "suggestions.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "torrents_db",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Netflix",
+  "id": "com.netflix.mediaclient",
+  "store_url": "https://play.google.com/store/apps/details?id=com.netflix.mediaclient",
+  "container": "/data/com.netflix.mediaclient/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "OfflineDb",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/",
+    "name": "offline.realm",
+    "type": "Realm"
+   },
+   {
+    "path": "/files/",
+    "name": "falkor.realm",
+    "type": "Realm"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "nfxpref.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Outlook",
+  "id": "com.microsoft.office.outlook",
+  "store_url": "https://play.google.com/store/apps/details?id=com.microsoft.office.outlook",
+  "container": "/data/com.microsoft.office.outlook/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "accompliAcct.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "acompli.db",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Gmail",
+  "id": "com.google.android.gm",
+  "store_url": "https://play.google.com/store/apps/details?id=com.google.android.gm",
+  "container": "/data/com.google.android.gm/",
+  "files": [
+   {
+    "path": "/cache/<User_ID>/",
+    "name": "TopNContactsGrpc*.dat",
+    "type": "JSON"
+   },
+   {
+    "path": "/cache/org.chromium.android_webview/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/cache/",
+    "name": "<Name>.attachment",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "<Email_Address>.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "bigTopDataDB.-<User_ID>",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "EmailProvider.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "metadata.-<User_ID>",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/downloads/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "Gmail.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "MailAppProvider.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "SHAREit",
+  "id": "com.lenovo.anyshare.gps",
+  "store_url": "https://play.google.com/store/apps/details?id=com.lenovo.anyshare.gps",
+  "container": "/data/com.lenovo.anyshare.gps/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "download.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "history.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "sharead.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "Settings.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/SHAREit/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "GalleryVault",
+  "id": "com.thinkyeah.galleryvault",
+  "store_url": "https://play.google.com/store/apps/details?id=com.thinkyeah.galleryvault",
+  "container": "/data/com.thinkyeah.galleryvault/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "file_action_log.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "galleryvault.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "log.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/.galleryvalut_DoNotDelete_<User_ID>/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "ProtonMail",
+  "id": "ch.protonmail.android",
+  "store_url": "https://play.google.com/store/apps/details?id=ch.protonmail.android",
+  "container": "/data/com.pinterest/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "<User_ID>-AttachmentMetadata",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "<User_ID>-ContactsDatabase.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "<User_ID>-MessagesDatabase.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "<User_ID>-NotificationsDatabase.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "<User_ID>-PendingActionsDatabase.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "<User_ID>-UnreadCountersDatabase.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/ProtonMail/emb_att/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "ch.protonmail.android_preferences.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Google Duo",
+  "id": "com.google.android.apps.tachyon",
+  "store_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.tachyon",
+  "container": "/data/com.google.android.apps.tachyon/",
+  "files": [
+   {
+    "path": "/cache/image_manager_disk_cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "tachyon.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "c o m .g o o g l e .a n d ro id.apps.tachyon_",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Spotify",
+  "id": "com.spotify.music",
+  "store_url": "https://play.google.com/store/apps/details?id=com.spotify.music",
+  "container": "/data/com.spotify.music/",
+  "files": [
+   {
+    "path": "/files/settings/",
+    "name": "prefs",
+    "type": "TXT"
+   },
+   {
+    "path": "/files/settings/Users/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "spotify_preferences.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "user-<User_ID>.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Google Calendar",
+  "id": "com.google.android.calendar",
+  "store_url": "https://play.google.com/store/apps/details?id=com.google.android.calendar",
+  "container": "/data/com.google.android.calendar/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "cal_v2a",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/sync_logs/",
+    "name": "*.log",
+    "type": "TXT"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.google.android.calendar_",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Silent Phone",
+  "id": "com.silentcircle.silentphone",
+  "store_url": "https://play.google.com/store/apps/details?id=com.silentcircle.silentphone",
+  "container": "/data/com.silentcircle.silentphone/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "<User_ID>_axo_store_enc.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "message_index.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "sc_contacts.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "sc_keystore.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "zids_sqlite.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.silentcircle.silentphone.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.silentcircle-silentphone_",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "VLC",
+  "id": "org.videolan.vlc",
+  "store_url": "https://play.google.com/store/apps/details?id=org.videolan.vlc",
+  "container": "/data/org.videolan.vlc/",
+  "files": [
+   {
+    "path": "/app_db/",
+    "name": "vlc_media.db",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Google Photos",
+  "id": "com.google.android.apps.photos",
+  "store_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.photos",
+  "container": "/data/com.google.android.apps.maps/",
+  "files": [
+   {
+    "path": "/cache/<User_ID>/",
+    "name": "TopNContactsGrpc*.dat",
+    "type": "JSON"
+   },
+   {
+    "path": "/cache/glide-cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "gphotos0.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "gphotos-1.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "local_trash.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "media_store_extras",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "accounts.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "",
+  "id": "com.google.android.apps.",
+  "store_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.",
+  "container": "/data/com.google.android.apps.docs.editor/",
+  "files": [
+   {
+    "path": "/cache/docs_glide/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "DocList.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "Storage.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/stashes/",
+    "name": "*",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "GoogleDriveSharedPreferences.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "YouTube",
+  "id": "com.google.android.youtube",
+  "store_url": "https://play.google.com/store/apps/details?id=com.google.android.youtube",
+  "container": "/data/com.google.android.youtube/",
+  "files": [
+   {
+    "path": "/cache/",
+    "name": "*.cache",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "identity.db",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Slack",
+  "id": "com.Slack",
+  "store_url": "https://play.google.com/store/apps/details?id=com.Slack",
+  "container": "/data/com.Slack/",
+  "files": [
+   {
+    "path": "/cache/image_manager_disk_cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "<Channel_ID>",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Google Drive",
+  "id": "com.google.android.apps.docs",
+  "store_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs",
+  "container": "/data/com.google.android.apps.docs/",
+  "files": [
+   {
+    "path": "/app_cello/<User_Email>/",
+    "name": "cello.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/cache/<User_ID>/",
+    "name": "TopNContactsGrpc*.dat",
+    "type": "JSON"
+   },
+   {
+    "path": "/cache/docs_glide/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "DocList.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "GoogleDriveSharedPreferences.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "webview.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Wire",
+  "id": "com.wire",
+  "store_url": "https://play.google.com/store/apps/details?id=com.wire",
+  "container": "/data/com.wire/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "<User_ID>",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/assets/",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.wire.preferences.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "AppLock",
+  "id": "com.domobile.applock.in",
+  "store_url": "https://play.google.com/store/apps/details?id=com.domobile.applock.in",
+  "container": "/data/com.domobile.applock/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "domobile_elock.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/Media/",
+    "name": "<User_ID>",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.domobile.applock_preferences.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/.MySecurityData/dont_remove/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/.dom0o7b1i1le/dont_remove/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Com/Store/Apps/Details?Id=",
+  "id": "https://play.google.com/store/apps/details?id=",
+  "store_url": "https://play.google.com/store/apps/details?id=",
+  "container": "/data/com.google.android.apps.chromecast.app/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "account.notifications.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "growthkit.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.google.android.apps.chromecast.",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.google.android.apps.chromecast.",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Google Keep",
+  "id": "com.google.android.keep",
+  "store_url": "https://play.google.com/store/apps/details?id=com.google.android.keep",
+  "container": "/data/com.google.android.keep/",
+  "files": [
+   {
+    "path": "/cache/image_manager_disk_cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "keep.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.google.android.keep_preferences.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Zoom",
+  "id": "us.zoom.videomeetings",
+  "store_url": "https://play.google.com/store/apps/details?id=us.zoom.videomeetings",
+  "container": "/data/us.zoom.videomeetings/",
+  "files": [
+   {
+    "path": "/data/<User_ID>@xmpp.zoom.us/",
+    "name": "<User_ID>@xmpp.zoom.us.asyn.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/data/<User_ID>@xmpp.zoom.us/",
+    "name": "<User_ID>@xmpp.zoom.us.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/data/<User_ID>@xmpp.zoom.us/",
+    "name": "<User_ID>@xmpp.zoom.us.idx.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/data/<User_ID>@xmpp.zoom.us/",
+    "name": "<User_ID>@xmpp.zoom.us.sync.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/data/",
+    "name": "zoommeeting.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/data/",
+    "name": "zoomus.db",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "iSharing",
+  "id": "com.isharing.isharing",
+  "store_url": "https://play.google.com/store/apps/details?id=com.isharing.isharing",
+  "container": "/data/com.isharing.isharing/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "com.hypertrack.common.device logs.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "Isharing_talk",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "ISHARING PREFS.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Burner",
+  "id": "com.adhoclabs.burner",
+  "store_url": "https://play.google.com/store/apps/details?id=com.adhoclabs.burner",
+  "container": "/data/com.adhoclabs.burner/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "burners.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "GeneralPreferences.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "OneDrive",
+  "id": "com.microsoft.skydrive",
+  "store_url": "https://play.google.com/store/apps/details?id=com.microsoft.skydrive",
+  "container": "/data/com.microsoft.skydrive/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "metadata",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "AriaStorage.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/aria/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Firefox",
+  "id": "org.mozilla.firefox",
+  "store_url": "https://play.google.com/store/apps/details?id=org.mozilla.firefox",
+  "container": "/data/org.mozilla.firefox/",
+  "files": [
+   {
+    "path": "/cache/<ID>.default/cache2/entries/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/cache/mozac_browser_icons/icons/",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/cache/mozac_browser_thumbnails/",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/databases/",
+    "name": "logins.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "top_sites",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/mozilla/<ID>.default/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/files/",
+    "name": "places.sqlite",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Microsoft Edge",
+  "id": "com.microsoft.emmx",
+  "store_url": "https://play.google.com/store/apps/details?id=com.microsoft.emmx",
+  "container": "/data/com.microsoft.emmx/",
+  "files": [
+   {
+    "path": "/app_chrome/Default/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/cache/Cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "BingSearchHistory.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.microsoft.emmx_preferences.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Opera",
+  "id": "com.opera.browser",
+  "store_url": "https://play.google.com/store/apps/details?id=com.opera.browser",
+  "container": "/data/com.opera.browser/",
+  "files": [
+   {
+    "path": "/app_opera/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/cache/cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "recent_searches.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Fitbit",
+  "id": "com.fitbit.FitbitMobile",
+  "store_url": "https://play.google.com/store/apps/details?id=com.fitbit.FitbitMobile",
+  "container": "/data/com.fitbit.FitbitMobile/",
+  "files": [
+   {
+    "path": "/cache/picasso-cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "exercise_db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "messages.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "social_db",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Nike Run Club",
+  "id": "com.nike.plusgps",
+  "store_url": "https://play.google.com/store/apps/details?id=com.nike.plusgps",
+  "container": "/data/com.nike.plusgps/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "com.nike.activitystore.database",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Chrome",
+  "id": "com.android.chrome",
+  "store_url": "https://play.google.com/store/apps/details?id=com.android.chrome",
+  "container": "/data/com.android.chrome/",
+  "files": [
+   {
+    "path": "/app_chrome/Default/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/app_tabs/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.android.chrome_preferences.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Runkeeper",
+  "id": "com.fitnesskeeper.runkeeper.pro",
+  "store_url": "https://play.google.com/store/apps/details?id=com.fitnesskeeper.runkeeper.pro",
+  "container": "/data/com.fitnesskeeper.runkeeper.pro/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "RunKeeper.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "PC.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "PC_PILL.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/cache/picasso-cache/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Tor Browser",
+  "id": "org.torproject.torbrowser",
+  "store_url": "https://play.google.com/store/apps/details?id=org.torproject.torbrowser",
+  "container": "/data/org.torproject.torbrowser/",
+  "files": [
+   {
+    "path": "/app_torservice/.tor/",
+    "name": "state",
+    "type": "TXT"
+   },
+   {
+    "path": "/files/mozilla/<ID>.default/",
+    "name": "browser.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Android/data/org.torproject.torbrowser/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "MyFitnessPal",
+  "id": "com.myfitnesspal.android",
+  "store_url": "https://play.google.com/store/apps/details?id=com.myfitnesspal.android",
+  "container": "/data/com.myfitnesspal.android/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "myfitnesspal.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/cache/picasso-cache/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Facebook",
+  "id": "com.facebook.katana",
+  "store_url": "https://play.google.com/store/apps/details?id=com.facebook.katana",
+  "container": "/data/com.facebook.katana/",
+  "files": [
+   {
+    "path": "/app_compactdisk/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/app_light_prefs/",
+    "name": "logged_in_<User_ID>",
+    "type": "JSON"
+   },
+   {
+    "path": "/cache/compactdisk/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/cache/org.chromium.android_webview/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "admined_pages_db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "contacts_db2",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "data_usage_db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "events.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "fb.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "local_media_db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "nearbytiles_db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "newsfeed.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "omnistore_<User_ID>_v01.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "prefs_db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "search_bootstrap_db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "threads_db2",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "time_in_app_<User_ID>.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "uploadmanager.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/ExoPlayerCacheDir/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.facebook.orca_preferences.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/DCIM/Facebook/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Skout",
+  "id": "com.skout.android",
+  "store_url": "https://play.google.com/store/apps/details?id=com.skout.android",
+  "container": "/data/com.skout.android/",
+  "files": [
+   {
+    "path": "/cache/.cache/c1/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "skout.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "skoutDatabase",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "LOGIN_PREFS.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "USERIDPREFS.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Discord",
+  "id": "com.discord",
+  "store_url": "https://play.google.com/store/apps/details?id=com.discord",
+  "container": "/data/com.discord/",
+  "files": [
+   {
+    "path": "/cache/app_images_cache_small/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.discord_preferences.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "prefsSessionDurable.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/Pictures/Discord/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Skype",
+  "id": "com.skype.raider",
+  "store_url": "https://play.google.com/store/apps/details?id=com.skype.raider",
+  "container": "/data/com.skype.raider/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "s4l-live:<User_ID>.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/live#3<User_ID>/",
+    "name": "eascache.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/live#3<User_ID>/",
+    "name": "main.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/live#3<User_ID>/",
+    "name": "qik_main.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/live#3<User_ID>/media_messaging/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Pictures/Skype/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Snapchat",
+  "id": "com.snapchat.android",
+  "store_url": "https://play.google.com/store/apps/details?id=com.snapchat.android",
+  "container": "/data/com.snapchat.android/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "arroyo.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "gallery_database.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "journal.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "main.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "memories.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "tcspahn.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/file_manager/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.snapchat.android_preferences.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "user_session_shared_pref.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/Snapchat/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Cyber Dust",
+  "id": "com.radicalapps.cyberdust",
+  "store_url": "https://play.google.com/store/apps/details?id=com.radicalapps.cyberdust",
+  "container": "/data/com.radicalapps.cyberdust/",
+  "files": [
+   {
+    "path": "/cache/image_manager_disk_cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "room-db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "AppPreferences.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Telegram",
+  "id": "org.telegram.messenger",
+  "store_url": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
+  "container": "/data/org.telegram.messenger/",
+  "files": [
+   {
+    "path": "/cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/files/",
+    "name": "cache4.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "userconfig.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/Android/data/org.telegram.",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Pictures/Telegram/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Telegram/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Messenger",
+  "id": "com.facebook.orca",
+  "store_url": "https://play.google.com/store/apps/details?id=com.facebook.orca",
+  "container": "/data/com.facebook.orca/",
+  "files": [
+   {
+    "path": "/app_light_prefs/",
+    "name": "logged_in_<User_ID>",
+    "type": "JSON"
+   },
+   {
+    "path": "/cache/audio/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/cache/fb_temp/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/cache/image/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "call_logs_db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "contacts_db2",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "omnistore_<User_ID>_v01.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "prefs_db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "threads_db2",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "tican_db_<User_ID>",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/image/",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/files/ExoPlayerCacheDir/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.facebook.orca_preferences.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/Pictures/Messenger/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Houseparty",
+  "id": "com.herzick.houseparty",
+  "store_url": "https://play.google.com/store/apps/details?id=com.herzick.houseparty",
+  "container": "/data/com.herzick.houseparty/",
+  "files": [
+   {
+    "path": "/cache/image_manager_disk_cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "instabug.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/",
+    "name": "default.realm",
+    "type": "Realm"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "instabug.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "TikTok",
+  "id": "com.zhiliaoapp.musically",
+  "store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
+  "container": "/data/com.zhiliaoapp.musically/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "<User_ID>_im.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "aweme.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "downloader.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "db_im_xx",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "TIKTOK.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "video.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "aweme_user.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/Android/data/com.zhiliaoapp.",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Android/data/com.zhiliaoapp.",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Textfree",
+  "id": "com.pinger.textfree",
+  "store_url": "https://play.google.com/store/apps/details?id=com.pinger.textfree",
+  "container": "/data/com.pinger.textfree/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "tfa",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/logs/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.pinger.textfree.application.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Instagram",
+  "id": "com.instagram.android",
+  "store_url": "https://play.google.com/store/apps/details?id=com.instagram.android",
+  "container": "/data/com.instagram.android/",
+  "files": [
+   {
+    "path": "/cache/",
+    "name": "ManifestFeed-<User_ID>.json",
+    "type": "JSON"
+   },
+   {
+    "path": "/cache/",
+    "name": "tmp_photo_*.jpg",
+    "type": "JPG"
+   },
+   {
+    "path": "/cache/original_images/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "contacts_db2",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "direct.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "fileregistry.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "time_in_app_<User_ID>.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "transactions.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/music/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/files/pending_media_images/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/files/rendered_videos/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "<User_ID>.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "<User_ID>_USER_PREFERENCES.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "<User_ID>_usersBootstrapService.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.instagram.android_preferences.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/Movies/Instagram/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Pictures/Instagram/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Google Hangouts",
+  "id": "com.google.android.talk",
+  "store_url": "https://play.google.com/store/apps/details?id=com.google.android.talk",
+  "container": "/data/com.google.android.talk/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "Babel<N>.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "accounts.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "TextNow",
+  "id": "com.enflick.android.TextNow",
+  "store_url": "https://play.google.com/store/apps/details?id=com.enflick.android.TextNow",
+  "container": "/data/com.enflick.android.TextNow/",
+  "files": [
+   {
+    "path": "/cache/org.chromium.android_webview/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "__leanplum.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "textnow_data.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "c o m .e n fl i c k .a n d ro id.TextNow_",
+    "type": "XML"
+   },
+   {
+    "path": "/Android/data/com.enflick.android.",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/TextNow/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Tinder",
+  "id": "com.tinder",
+  "store_url": "https://play.google.com/store/apps/details?id=com.tinder",
+  "container": "/data/com.tinder/",
+  "files": [
+   {
+    "path": "/cache/picasso-cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "tinder.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "SP.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "imo",
+  "id": "com.imo.android.imous",
+  "store_url": "https://play.google.com/store/apps/details?id=com.imo.android.imous",
+  "container": "/data/com.imo.android.imous/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "accountdb.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "imofriends.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/",
+    "name": "*",
+    "type": "JSON"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.imo.android.imous_preferences.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/IMO/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Viber",
+  "id": "com.viber.voip",
+  "store_url": "https://play.google.com/store/apps/details?id=com.viber.voip",
+  "container": "/data/com.viber.voip/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "viber_data",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "viber_messages",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "viber_prefs",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.viber.voip.ViberPrefs.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/Android/data/com.viber.voip/cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Pictures/Viber/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Viber/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Whisper",
+  "id": "sh.whisper",
+  "store_url": "https://play.google.com/store/apps/details?id=sh.whisper",
+  "container": "/data/sh.whisper/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "c.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "w.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "sh.whisper_preferences.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "MeWe",
+  "id": "com.mewe",
+  "store_url": "https://play.google.com/store/apps/details?id=com.mewe",
+  "container": "/data/com.mewe/",
+  "files": [
+   {
+    "path": "/cache/image_manager_disk_cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "app_database",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "SGSession.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Kik",
+  "id": "kik.android",
+  "store_url": "https://play.google.com/store/apps/details?id=kik.android",
+  "container": "/data/kik.android/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "<User_ID>.KikDatabase.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "<User_ID>.userRosterEntries.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "<User_ID>.KikPreferences.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/Kik/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Pinterest",
+  "id": "com.pinterest",
+  "store_url": "https://play.google.com/store/apps/details?id=com.pinterest",
+  "container": "/data/com.pinterest/",
+  "files": [
+   {
+    "path": "/cache/picasso-cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/cache/video/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "pinterest-db<Number>",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "pinterest.invite_preferences_manager.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "pinterest.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/app_tts-cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/cache/image_manager_disk_cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "gmm_myplaces.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "gmm_storage.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "gmm_sync.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "settings_preference.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "WeChat",
+  "id": "com.tencent.mm",
+  "store_url": "https://play.google.com/store/apps/details?id=com.tencent.mm",
+  "container": "/data/com.tencent.mm/",
+  "files": [
+   {
+    "path": "/MicroMsg/<User_ID>/",
+    "name": "EnMicroMsg.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/MicroMsg/<User_ID>/",
+    "name": "SnsMicroMsg.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Tencent/MicroMsg/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "LINE",
+  "id": "jp.naver.line.android",
+  "store_url": "https://play.google.com/store/apps/details?id=jp.naver.line.android",
+  "container": "/data/jp.naver.line.android/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "call_history",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "naver_line",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "search.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Pictures/LINE/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Reddit",
+  "id": "com.reddit.frontpage",
+  "store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
+  "container": "/data/com.reddit.frontpage/",
+  "files": [
+   {
+    "path": "/cache/image_manager_disk_cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "reddit_db_<User_ID>",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "wallet.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.reddit.storage.account.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.reddit.user_settings.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/Pictures/Reddit/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "WhatsApp",
+  "id": "com.whatsapp",
+  "store_url": "https://play.google.com/store/apps/details?id=com.whatsapp",
+  "container": "/data/com.whatsapp/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "axolotol.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "chatsettings.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "location.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "media.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "msgstore.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "wa.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/Avatars/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/files/Logs/",
+    "name": "*",
+    "type": "TXT"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.whatsapp_preferences.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "RegisterPhone.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/WhatsApp/Backups/",
+    "name": "*",
+    "type": "SQLite"
+   },
+   {
+    "path": "/WhatsApp/Databases/",
+    "name": "*",
+    "type": "SQLite"
+   },
+   {
+    "path": "/WhatsApp/Media/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Signal",
+  "id": "org.thoughtcrime.securesms",
+  "store_url": "https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms",
+  "container": "/data/org.thoughtcrime.securesms/",
+  "files": [
+   {
+    "path": "/cache/log/",
+    "name": "*",
+    "type": "TXT"
+   },
+   {
+    "path": "/databases/",
+    "name": "signal.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/files/avatars/",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "org.thoughtcrime.securesms_",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "SecureSMS-Preferences.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/Signal/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Twitter",
+  "id": "com.twitter.android",
+  "store_url": "https://play.google.com/store/apps/details?id=com.twitter.android",
+  "container": "/data/com.twitter.android/",
+  "files": [
+   {
+    "path": "/databases/",
+    "name": "<User_ID>.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "<User_ID>-dm.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "<User_ID>-drafts.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "<User_ID>-NN.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "<User_ID>-scribe.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "global.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.twitter.android_preferences.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "PostActivity.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "TimelineActivity.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/Android/data/com.twitter.android/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Pictures/Twitter/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Uber",
+  "id": "com.ubercab",
+  "store_url": "https://play.google.com/store/apps/details?id=com.ubercab",
+  "container": "/data/com.ubercab/",
+  "files": [
+   {
+    "path": "/files/base-key-value-store/",
+    "name": "realtime-demo_KEY_CITY",
+    "type": "JSON"
+   },
+   {
+    "path": "/files/base-key-value-store/",
+    "name": "realtime-demo_KEY_RIDER",
+    "type": "JSON"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "",
+  "id": "com.paypal.android.",
+  "store_url": "https://play.google.com/store/apps/details?id=com.paypal.android.",
+  "container": "/data/com.paypal.android.p2pmobile/",
+  "files": [
+   {
+    "path": "/cache/picasso-cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "com.paypal.android.p2pmobile.xml",
+    "type": "XML"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Wickr",
+  "id": "com.mywickr.wickr2",
+  "store_url": "https://play.google.com/store/apps/details?id=com.mywickr.wickr2",
+  "container": "/data/com.mywickr.wickr2/",
+  "files": [
+   {
+    "path": "/cache/dec/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "wickr_db",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "android",
+  "name": "Venmo",
+  "id": "com.venmo",
+  "store_url": "https://play.google.com/store/apps/details?id=com.venmo",
+  "container": "/data/com.ubercab/",
+  "files": [
+   {
+    "path": "/cache/picasso-cache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/databases/",
+    "name": "mparticle.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/databases/",
+    "name": "venmo.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_prefs/",
+    "name": "Venmo.xml",
+    "type": "XML"
+   }
+  ]
+ }
+]

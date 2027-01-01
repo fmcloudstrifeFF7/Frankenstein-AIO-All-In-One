@@ -1,0 +1,2674 @@
+[
+ {
+  "platform": "ios",
+  "name": "Doodle Easy Scheduling",
+  "id": "938182547",
+  "store_url": "https://apps.apple.com/us/app/doodle-easy-scheduling/id938182547",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "doodle.yapdb",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/com.doodle.Doodle-App/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.doodle.Doodle-App.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Microsoft Onedrive",
+  "id": "477537958",
+  "store_url": "https://apps.apple.com/us/app/microsoft-onedrive/id477537958",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Database/",
+    "name": "moddatabase.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.microsoft.skydrive.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "group.com.microsoft.onedrive.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/OneDrive/DatabaseQT/",
+    "name": "QTMetadata.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/OneDrive/StramCacheQT/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Air France",
+  "id": "391968627",
+  "store_url": "https://apps.apple.com/us/app/air-france/id391968627",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/",
+    "name": "bagtracking.realm",
+    "type": "Realm"
+   },
+   {
+    "path": "/",
+    "name": "checkinkit.realm",
+    "type": "Realm"
+   },
+   {
+    "path": "/",
+    "name": "flightStatusKit.realm",
+    "type": "Realm"
+   },
+   {
+    "path": "/",
+    "name": "reservation.realm",
+    "type": "Realm"
+   },
+   {
+    "path": "/",
+    "name": "trackandtrace.realm",
+    "type": "Realm"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Klm",
+  "id": "391732065",
+  "store_url": "https://apps.apple.com/us/app/klm/id391732065",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "CoreAppRedesign_iPhone.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/com.klm.mobile.iphone.",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.klm.mobile.iphone.klmmobile.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Dropbox Backup Sync Share",
+  "id": "327630330",
+  "store_url": "https://apps.apple.com/us/app/dropbox-backup-sync-share/id327630330",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "spotlight.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/Users/<User_ID>/",
+    "name": "Dropbox.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/Users/<User_ID>/",
+    "name": "metadata.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/Users/<User_ID>/",
+    "name": "offline.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/Users/<User_ID>/",
+    "name": "recent_actions_local.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/Users/<User_ID>/",
+    "name": "recent_actions_server.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/Users/<User_ID>/",
+    "name": "starred_infos_local.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Cache/Users/<User_ID>/FileCache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.getdropbox.Dropbox.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/",
+    "name": "F i le P r o v id e r S torage/<User-ID>/ *",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "group.com.getdropbox.Dropbox.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Users/<User_ID>/",
+    "name": "Dropbox.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Users/<User_ID>/",
+    "name": "file_provider_metadata_with_",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Users/<User_ID>/",
+    "name": "upload_queue_v2.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Users/<User_ID>/FileCache/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Lufthansa",
+  "id": "299219152",
+  "store_url": "https://apps.apple.com/us/app/lufthansa/id299219152",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Application",
+    "name": "Support/ Database.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/com.lufthansa.launcher/",
+    "name": "*",
+    "type": "XML"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.lufthansa.launcher.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Airbnb",
+  "id": "401626263",
+  "store_url": "https://apps.apple.com/app/airbnb/id401626263",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "guest_inbox_<User_ID>.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/",
+    "name": "host_inbox_<User_ID>.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/ guest_inbox_<User_ID>.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/ messaging_core.sqlite3",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/",
+    "name": "<User_ID>_itinerary.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/",
+    "name": "AIRAccount_active_account_login",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Caches/",
+    "name": "AIRUser_<User_ID>",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Caches/",
+    "name": "AIRWishlist_<User_ID>",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Caches/default/",
+    "name": "com.hackemist. *",
+    "type": "PNG"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.airbnb.app.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Microsoft Teams",
+  "id": "1113153706",
+  "store_url": "https://apps.apple.com/us/app/microsoft-teams/id1113153706",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/.IntuneMAM/",
+    "name": "Config.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Shiftr/",
+    "name": "Shiftr.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.microsoft.skype.teams.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "group.com.microsoft.skype.teams.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/SkypeSpacesDogfood/<Team_ID>/",
+    "name": "SkypeSpacesDogfood-<GUID>.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/SkypeSpacesDogfood/Downloads/<Team_ID>/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Skyscanner Travel Deals",
+  "id": "415458524",
+  "store_url": "https://apps.apple.com/us/app/skyscanner-travel-deals/id415458524",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "MiniEvents.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/WatchedFlights/",
+    "name": "WatchedFlights.json",
+    "type": "JSON"
+   },
+   {
+    "path": "/Library/Caches/com.hackemist.",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/",
+    "name": "L ib r a ry / C a ches/net.skyscanner.iphone/ Cache.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/net.skyscanner.iphone/",
+    "name": "*",
+    "type": "JSON"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "net.skyscanner.iphone.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Booking Com Hotels Travel",
+  "id": "367003839",
+  "store_url": "https://apps.apple.com/us/app/booking-com-hotels-travel/id367003839",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Application",
+    "name": "Support/ BookingClouds",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/ KeyValueStorageAccountDomain",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/ KeyValueStorageRecentsDomain",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/ KeyValueStorageSharedDomain",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Caches/",
+    "name": "location_cache_V2.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/com.booking.BookingApp/",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/Library/Caches/com.booking.BookingApp/",
+    "name": "*",
+    "type": "JSON"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.booking.BookingApp.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Tripadvisor Hotels Vacation",
+  "id": "284876795",
+  "store_url": "https://apps.apple.com/us/app/tripadvisor-hotels-vacation/id284876795",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "FSQPVisitStoreLocations.archive",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/",
+    "name": "geo_recents",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/",
+    "name": "logged_in_user_info",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/",
+    "name": "shortlist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/",
+    "name": "ta-journal.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/",
+    "name": "TripAdvisor-Preferences.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/",
+    "name": "typeahead_recents",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/inbox/",
+    "name": "db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/com.tripadvisor.",
+    "name": "*",
+    "type": "JSON"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.tripadvisor.LocalPicks.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Caches/SentryCras/ProtonMail/Data/",
+    "name": "CrashState.json",
+    "type": "JSON"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "ch.protonmail.protonmail.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/",
+    "name": "ProtonMail.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "group.ch.protonmail.protonmail.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "https://apps.apple.com/us/developer/radical-app-llc/id1004670836",
+  "id": "1004670836",
+  "store_url": "https://apps.apple.com/us/developer/radical-app-llc/id1004670836",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "<User_ID>",
+    "type": "Realm"
+   },
+   {
+    "path": "/Documents/",
+    "name": "contacts.json",
+    "type": "JSON"
+   },
+   {
+    "path": "/Documents/",
+    "name": "default.realm",
+    "type": "Realm"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.mentionmobile.cyberdust.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Foursquare Swarm Check In App",
+  "id": "870161082",
+  "store_url": "https://apps.apple.com/us/app/foursquare-swarm-check-in-app/id870161082",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Caches/",
+    "name": "foursquare.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.foursquare.robin.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Silent Phone",
+  "id": "554269204",
+  "store_url": "https://apps.apple.com/us/app/silent-phone/id554269204",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Application",
+    "name": "Support/ com. ChatMessages_cipher.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/com. axo_<User-ID>_secure_sql.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/com. zids_sqlite.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.silentcircle.SilentPhone.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Uber",
+  "id": "368677368",
+  "store_url": "https://apps.apple.com/us/app/uber/id368677368",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "database.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/com. *",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/Persistent client",
+    "type": "JSON"
+   },
+   {
+    "path": "/Library/Caches/com.ubercab.UberClient/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.ubercab.UberClient.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Google Maps Transit Food",
+  "id": "585027354",
+  "store_url": "https://apps.apple.com/us/app/google-maps-transit-food/id585027354",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/GMSCacheStorage-AZSpotlight",
+    "name": "AZSpotlightStorageModel.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/CachedRoutes/ *",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/ MyMaps.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/ SavedUserEvent3.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/ Tiles.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/ImageCache",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/Library/Caches/com.google.",
+    "name": "Profile.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.google.Maps.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "CurrentDirections",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "group.com.google.Maps.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Eventbrite",
+  "id": "487922291",
+  "store_url": "https://apps.apple.com/us/app/eventbrite/id487922291",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "default.realm",
+    "type": "Realm"
+   },
+   {
+    "path": "/Library/Caches/com.eventbrite.",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.eventbrite.attendee.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Slack",
+  "id": "618783545",
+  "store_url": "https://apps.apple.com/us/app/slack/id618783545",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Application",
+    "name": "Support/Slack/ main_db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/com.tinyspeck.chatlyio/",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/Library/Caches/default/com.hackemist.",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.tinyspeck.chatlyio.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Gmail Email By Google",
+  "id": "422689480",
+  "store_url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Caches/com.google.commmon.",
+    "name": "Profile.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/drivekit/users/<User_ID>/",
+    "name": "cello.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/data/ sqlitedb",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Waze Navigation Live Traffic",
+  "id": "323229106",
+  "store_url": "https://apps.apple.com/us/app/waze-navigation-live-traffic/id323229106",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Document/",
+    "name": "user",
+    "type": "TXT"
+   },
+   {
+    "path": "/Document/",
+    "name": "session",
+    "type": "TXT"
+   },
+   {
+    "path": "/Document/",
+    "name": "preferences",
+    "type": "TXT"
+   },
+   {
+    "path": "/Document/",
+    "name": "user.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.waze.iphone.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Tutanota",
+  "id": "922429609",
+  "store_url": "https://apps.apple.com/us/app/tutanota/id922429609",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Preferences/",
+    "name": "de.tutao.tutanota.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/WebKit/WebsiteData/IndexedDB/",
+    "name": "IndexedDB.sqlite3",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/WebKit/WebsiteData/LocalStorage/",
+    "name": "file__0.localstorage",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Google Drive",
+  "id": "507874739",
+  "store_url": "https://apps.apple.com/us/app/google-drive/id507874739",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/<User_ID>/",
+    "name": "comments_snapshot_<User_ID>.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/drivekit/users/<User_ID>/cello/",
+    "name": "cello.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/drivekit/users/<User_ID>/files/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Documents/drivekit/users/<User_ID>/logs/",
+    "name": "*",
+    "type": "TXT"
+   },
+   {
+    "path": "/Documents/drivekit/users/<User_ID>/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/drivekit/users/<User_ID>/",
+    "name": "cacheV0.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.google.Drive.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Wire Secure Messenger",
+  "id": "930944768",
+  "store_url": "https://apps.apple.com/us/app/wire-secure-messenger/id930944768",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.wearezeta.zclient.ios.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/AccountData/<GUID>/store/",
+    "name": "store.wiredatabase",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Accounts/",
+    "name": "*",
+    "type": "JSON"
+   },
+   {
+    "path": "/Library/Caches/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "group.com.wearezeta.zclient.ios.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Brave Private Browser Vpn",
+  "id": "1052879175",
+  "store_url": "https://apps.apple.com/us/app/brave-private-browser-vpn/id1052879175",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/Downloads/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Firefox Focus Privacy Browser",
+  "id": "1055677337",
+  "store_url": "https://apps.apple.com/us/app/firefox-focus-privacy-browser/id1055677337",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Preferences/",
+    "name": "org.mozilla.ios.Focus.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/",
+    "name": "L ib r a r y/Caches/KSCrash/Firefox Focus/ CrashState.json",
+    "type": "JSON"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Linkedin Network Job Finder",
+  "id": "288429040",
+  "store_url": "https://apps.apple.com/us/app/linkedin-network-job-finder/id288429040",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "Messenger.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/LIImageCache",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/WebKit/NetworkCache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.linkedin.LinkedIn.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Burner Private Phone Line",
+  "id": "505800761",
+  "store_url": "https://apps.apple.com/us/app/burner-private-phone-line/id505800761",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Caches/com.adhoclabs.burner/",
+    "name": "Cache.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/com.adhoclabs.burner/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/",
+    "name": "Phoenix.sqlite",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Google Chrome",
+  "id": "535886823",
+  "store_url": "https://apps.apple.com/us/app/google-chrome/id535886823",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Application",
+    "name": "Support/Google/ *",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/com.google.commmon.",
+    "name": "Profile.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.google.chrome.ios.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Zoom Cloud Meetings",
+  "id": "546505307",
+  "store_url": "https://apps.apple.com/us/app/zoom-cloud-meetings/id546505307",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/data/",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/Documents/data/",
+    "name": "zoommeeting.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/data/",
+    "name": "zoomus.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/data/",
+    "name": "zoomus.tmp.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/data/<User_ID>/",
+    "name": "<User_ID>@xmpp.zoom.us.asyn.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/data/<User_ID>/",
+    "name": "<User_ID>@xmpp.zoom.us.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/data/<User_ID>/",
+    "name": "<User_ID>@xmpp.zoom.us.idx.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/data/<User_ID>/",
+    "name": "<User_ID>@xmpp.zoom.us.sync.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "us.zoom.videomeetings.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Microsoft Edge Web Browser",
+  "id": "1288723196",
+  "store_url": "https://apps.apple.com/us/app/microsoft-edge-web-browser/id1288723196",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "OfflineCache.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/CitrixLogs/Diagnostics/",
+    "name": "*",
+    "type": "CSV"
+   },
+   {
+    "path": "/Documents/TabScreenshot/",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/ChromeSync/ *",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/com.microsoft.msedge/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.microsoft.msedge.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Logmein",
+  "id": "479229407",
+  "store_url": "https://apps.apple.com/us/app/logmein/id479229407",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/LogMeInConfig/",
+    "name": "com.logmein.ignition.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/Library/LogMeInConfig/",
+    "name": "sessiondata.xml",
+    "type": "XML"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.logmein.logmein.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Duckduckgo Privacy Browser",
+  "id": "663592361",
+  "store_url": "https://apps.apple.com/us/app/duckduckgo-privacy-browser/id663592361",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.duckduckgo.mobile.ios.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Onion Browser",
+  "id": "519296448",
+  "store_url": "https://apps.apple.com/us/app/onion-browser/id519296448",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "bookmarks.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Caches/com.miketigas.",
+    "name": "Cache.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/tor/",
+    "name": "state",
+    "type": "TXT"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.miketigas.OnionBrowser.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Firefox Private Safe Browser",
+  "id": "989804926",
+  "store_url": "https://apps.apple.com/us/app/firefox-private-safe-browser/id989804926",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Caches/WebKit/NetworkCache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "org.mozilla.ios.Firefox.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/profile.profile/",
+    "name": "browser.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/profile.profile/",
+    "name": "logins.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/profile.profile/",
+    "name": "places.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/profile.profile/",
+    "name": "tabState.archive",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "group.org.mozilla.ios.Firefox.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Coverme Private Text Call",
+  "id": "593652484",
+  "store_url": "https://apps.apple.com/us/app/coverme-private-text-call/id593652484",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "ContactCache",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/",
+    "name": "miliao.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/",
+    "name": "notification.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/",
+    "name": "Profile.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/logs/",
+    "name": "*.log",
+    "type": "TXT"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.coverme.covermeAdhoc.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Imo Video Calls And Chat Hd",
+  "id": "1400579543",
+  "store_url": "https://apps.apple.com/us/app/imo-video-calls-and-chat-hd/id1400579543",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "imo_acc",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/",
+    "name": "imo_last_ts_log_appAlive",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/",
+    "name": "imo_save_media_local_setting_1",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/",
+    "name": "imo_stories",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Caches/default/com.hackemist.",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/videos/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "co.babypenguin.imo.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/",
+    "name": "IMODb2.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/",
+    "name": "IMOShareDb.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "group.co.babypenguin.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Signal Private Messenger",
+  "id": "874139669",
+  "store_url": "https://apps.apple.com/us/app/signal-private-messenger/id874139669",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Caches/",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/Library/Logs/",
+    "name": "*.log",
+    "type": "TXT"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "org.whispersystems.signal.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Attachments/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/grdb/",
+    "name": "signal.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/ProfileAvatars/",
+    "name": "*",
+    "type": "JPG"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Viber Messenger Chats Calls",
+  "id": "382617920",
+  "store_url": "https://apps.apple.com/us/app/viber-messenger-chats-calls/id382617920",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/Attachments/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Documents/ChatExIcons/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Documents/UserEngagement/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/com.viber/fsCachedData/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.viber.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/com.viber/AttachmentsPreview/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/com.viber/ContactIcons/",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/com.viber/database/",
+    "name": "Contacts.data",
+    "type": "SQLite"
+   },
+   {
+    "path": "/com.viber/settings/",
+    "name": "Settings.data",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Discord Talk Chat Hang Out",
+  "id": "985746746",
+  "store_url": "https://apps.apple.com/us/app/discord-talk-chat-hang-out/id985746746",
+  "container": "",
+  "files": [
+   {
+    "path": "/Documents/mmkv/",
+    "name": "mmkv.default",
+    "type": "JSON"
+   },
+   {
+    "path": "/Documents/RCTAsyncLocalStorage_V1/",
+    "name": "manifest.json",
+    "type": "JSON"
+   },
+   {
+    "path": "/Library/Caches/com.hackemist.SDImageCache/",
+    "name": "*",
+    "type": "PNG"
+   },
+   {
+    "path": "/Library/Caches/com.hammerandchisel.discord/",
+    "name": "Cache.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/com.hammerandchisel.discord/",
+    "name": "*",
+    "type": "JSON"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.hammerandchisel.discord.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Skout Meet New People",
+  "id": "302324249",
+  "store_url": "https://apps.apple.com/us/app/skout-meet-new-people/id302324249",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Application",
+    "name": "Support/SKOUT/ SKCache.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/default/com.hackemist.",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.skout.SKOUT.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Wechat",
+  "id": "414478124",
+  "store_url": "https://apps.apple.com/us/app/wechat/id414478124",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/<User_ID>/",
+    "name": "mmsetting.archive",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/<User_ID>/",
+    "name": "wc005_008.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/<User_ID>/DB/",
+    "name": "MM.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/<User_ID>/DB/",
+    "name": "WCDB_Contact.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.tencent.xin.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Facebook",
+  "id": "284882215",
+  "store_url": "https://apps.apple.com/us/app/facebook/id284882215",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "time_in_app_<User_ID>.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/com.facebook.",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/graphStoreDB/",
+    "name": "GraphStore_<User_ID>.sqlite3",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/messenger_contacts.<GUID>/",
+    "name": "fbsyncstore.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/video_cache.<GUID>/storage/",
+    "name": "*",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.facebook.Facebook.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Kik",
+  "id": "357218860",
+  "store_url": "https://apps.apple.com/us/app/kik/id357218860",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Caches/com.kik.chat/fsCachedData/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.kik.chat.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/cores/private/<User-ID>/globalDefaults/",
+    "name": "kik.defaults",
+    "type": "Plist"
+   },
+   {
+    "path": "/cores/private/<User-ID>/suggested-chats/",
+    "name": "suggested",
+    "type": "JSON"
+   },
+   {
+    "path": "/cores/private/<User-ID>/urlData/",
+    "name": "*",
+    "type": "PNG"
+   },
+   {
+    "path": "/globalDefaults/",
+    "name": "kik.defaults",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "group.com.kik.chat.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Skype For Iphone",
+  "id": "304878510",
+  "store_url": "https://apps.apple.com/us/app/skype-for-iphone/id304878510",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/RCTAsyncLocalStorage_V1/",
+    "name": "manifest.json",
+    "type": "JSON"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/Skype4LifeSlimCore/ main.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/Logs/",
+    "name": "com.skype.*.log",
+    "type": "TXT"
+   },
+   {
+    "path": "/Library/LocalDatabase/",
+    "name": "s4l-<Skype_Username>.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.skype.skype.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/",
+    "name": "s4l-<Skype_Username>.db",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Whatsapp Messenger",
+  "id": "310633997",
+  "store_url": "https://apps.apple.com/us/app/whatsapp-messenger/id310633997",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "Blockedcontacts.dat",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/",
+    "name": "calls.backup.log",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/",
+    "name": "StatusMessages.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Caches/ChatMedia/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/GalleryMedia/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/net.whatsapp.WhatsApp/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/spotlight-profile-v2/",
+    "name": "*",
+    "type": "PNG"
+   },
+   {
+    "path": "/Library/Logs/",
+    "name": "whatsapp-*.log",
+    "type": "TXT"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "net.whatsapp.WhatsApp.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/",
+    "name": "calls.log",
+    "type": "Plist"
+   },
+   {
+    "path": "/",
+    "name": "CallHistory.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/",
+    "name": "ChatStorage.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/",
+    "name": "ContactsV2.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/",
+    "name": "current_wallpaper.jpg",
+    "type": "JPG"
+   },
+   {
+    "path": "/",
+    "name": "Location.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Biz/",
+    "name": "Biz.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/fts/",
+    "name": "ChatSearch*.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "group.net.whatsapp.WhatsApp.",
+    "type": "Plist"
+   },
+   {
+    "path": "/Media/Profile/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Message/Media/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/stickers/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Messenger",
+  "id": "454638411",
+  "store_url": "https://apps.apple.com/us/app/messenger/id454638411",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/com.facebook.Messenger.preferences/",
+    "name": "<User_ID>.session",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/messenger_secure_messages.sessionless.1/",
+    "name": "<User_ID>_threadStateStore.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/messenger_secure_messages.sessionless.1/",
+    "name": "<User_ID>_v1464784789_tincan.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/graphStoreDB/",
+    "name": "GraphStore_<User_ID>.sqlite3",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.facebook.Messenger.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/",
+    "name": "lightspeed-<User_ID>.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/_store_<GUID>/messenger_contacts.v1/",
+    "name": "fbomnistore.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_messenger_contacts.<GUID>/",
+    "name": "fbomnistore.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/shared_messenger_messages.<GUID>/",
+    "name": "orca2.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/lightspeed-imageCache/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Telegram Messenger",
+  "id": "686449807",
+  "store_url": "https://apps.apple.com/us/app/telegram-messenger/id686449807",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Preferences/",
+    "name": "ph.telegra.Telegraph.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Caches/ph.telegra.Telegraph/fsCachedData/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/telegram-data/account-<Account_ID>/postbox/db/",
+    "name": "db_sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/telegram-data/account-<Account_ID>/postbox/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/telegram-data/logs/",
+    "name": "*",
+    "type": "TXT"
+   },
+   {
+    "path": "/telegram-data/share-logs/",
+    "name": "*",
+    "type": "TXT"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Line",
+  "id": "443904275",
+  "store_url": "https://apps.apple.com/us/app/line/id443904275",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Caches/jp.naver.line/fsCachedData/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "jp.naver.line.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/KeepFileProvider/ Keep.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/PrivateStore/ ChetExt.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/PrivateStore/ E2EEData.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/PrivateStore/ Line.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "group.com.linecorp.line.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Textnow Call Text Unlimited",
+  "id": "314716233",
+  "store_url": "https://apps.apple.com/us/app/textnow-call-text-unlimited/id314716233",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "<User-ID>",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/com.hackemist.SDWebImageCache.",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/ eventHistory.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/Logs/sip/",
+    "name": "*.log",
+    "type": "TXT"
+   },
+   {
+    "path": "/Library/Caches/media/",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.tinginteractive.usms.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Google Duo",
+  "id": "1096918571",
+  "store_url": "https://apps.apple.com/us/app/google-duo/id1096918571",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/logs/",
+    "name": "*",
+    "type": "TXT"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/ DataStore",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/com.google.commmon.SSO/<User_ID>/",
+    "name": "Profile.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.google.Tachyon.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Wickr Me Private Messenger",
+  "id": "528962154",
+  "store_url": "https://apps.apple.com/us/app/wickr-me-private-messenger/id528962154",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Caches/KSCrashReports/Wickr",
+    "name": "Me/ *",
+    "type": "JSON"
+   },
+   {
+    "path": "/Library/Caches/Sessions/Wickr",
+    "name": "Me/ *",
+    "type": "JSON"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.mywickr.wickr.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/",
+    "name": "wickrLocal.sqlite",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Mewe Network",
+  "id": "918464474",
+  "store_url": "https://apps.apple.com/us/app/mewe-network/id918464474",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "Sgrouplesdb.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/com.hackemist.SDImageCache/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Houseparty",
+  "id": "1065781769",
+  "store_url": "https://apps.apple.com/us/app/houseparty/id1065781769",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "houseparty.rocky.phonenumbers",
+    "type": "Realm"
+   },
+   {
+    "path": "/Documents/",
+    "name": "houseparty.rocky.realm",
+    "type": "Realm"
+   },
+   {
+    "path": "/Library/Caches/com.herzick.houseparty/fsCachedData/",
+    "name": "*",
+    "type": "JSON"
+   },
+   {
+    "path": "/Library/IBGLog/",
+    "name": "INGUserAttribute.txt",
+    "type": "TXT"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.herzick.houseparty.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "Houseparty.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Tinder Dating New People",
+  "id": "547702041",
+  "store_url": "https://apps.apple.com/us/app/tinder-dating-new-people/id547702041",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Application",
+    "name": "Support/ Tinder2.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.cardify.tinder.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Amazon Prime Video",
+  "id": "545519333",
+  "store_url": "https://apps.apple.com/us/app/amazon-prime-video/id545519333",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Caches/com.amazon.AIVAdvertCache/",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Private Photo Vault Pic Safe",
+  "id": "417571834",
+  "store_url": "https://apps.apple.com/us/app/private-photo-vault-pic-safe/id417571834",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Application",
+    "name": "Support/ PPVCoreData.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/PPV_Pics/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.enchantedcloud.photovault.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Paypal",
+  "id": "283646709",
+  "store_url": "https://apps.apple.com/us/app/paypal/id283646709",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.yourcompany.PPClient.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Fitbit Health Fitness",
+  "id": "462638897",
+  "store_url": "https://apps.apple.com/us/app/fitbit-health-fitness/id462638897",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "fitbit.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/Fitbit/Defaults/ UserInfo.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/",
+    "name": "L i b r a r y/ C a c h e s /com.fitbit.FitbitMobile/ *",
+    "type": "JSON"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.fitbit.FitbitMobile.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Google Photos",
+  "id": "962194608",
+  "store_url": "https://apps.apple.com/us/app/google-photos/id962194608",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Application",
+    "name": "Support/store/ collections-<User_ID>",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/store/ photos-<User_ID>",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.google.photos.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Snapchat",
+  "id": "447188370",
+  "store_url": "https://apps.apple.com/us/app/snapchat/id447188370",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "user.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/",
+    "name": "chatConversationStore.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/",
+    "name": "friendsForAsyncDecode.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/",
+    "name": "stories.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/gallery_data_object/1/<User_ID>/",
+    "name": "scdb-27.sqlite3",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/global_scoped/Gallery/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/com.snap.file_",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/SCCache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.toyopagroup.picaboo.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Venmo",
+  "id": "351727428",
+  "store_url": "https://apps.apple.com/us/app/venmo/id351727428",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "Model.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/",
+    "name": "mParticle28.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/com.hackemist.",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "net.kortina.labs.Venmo.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Adidas Running App Runtastic",
+  "id": "336599882",
+  "store_url": "https://apps.apple.com/us/app/adidas-running-app-runtastic/id336599882",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/raw_traces/<User_ID>/",
+    "name": "*",
+    "type": "CSV"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/runtastic/ RTCoreDataAdditionalSessionInfo.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/runtastic/ RTCoreDataGeoImageInfo.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/runtastic/ RTCoreDataHeartRateInfo.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/runtastic/ RTCoreDataLiveTrackingInfo.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/runtastic/ RTCoreDataLocationInfo.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/runtastic/ RTCoreDataRoute.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/runtastic/ RTCoreDataSession.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/runtastic/ RTCoreDataSpeedInfo.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/runtastic/ RTCoreDataUser.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/runtastic/ RTDatabaseEventTrace.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/runtastic/ RTDatabaseGoalInfo.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/runtastic/ RTDatabaseStepInfo.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/runtastic/ RTDatabaseWorkout.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "at.runtastic.gpssportapp.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Imgur Funny Meme Gif Maker",
+  "id": "639881495",
+  "store_url": "https://apps.apple.com/us/app/imgur-funny-meme-gif-maker/id639881495",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Caches/com.hackemist.",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/Logs/",
+    "name": "*.log",
+    "type": "TXT"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Instagram",
+  "id": "389801252",
+  "store_url": "https://apps.apple.com/us/app/instagram/id389801252",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "time_in_app_<User_ID>.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/<User_ID>/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/Items/",
+    "name": "lastentries.<User_ID>.1.coded",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/<User_ID>/ pending-requests.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/ <User_ID>.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.burbn.instagram.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "group.com.burbn.instagram.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Spotify Music And Podcasts",
+  "id": "324684580",
+  "store_url": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Application",
+    "name": "Support/ mercury.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/ *",
+    "type": "JPG"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/Users/ *",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/com.spotify.client/",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.spotify.client.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Reddit",
+  "id": "1064216828",
+  "store_url": "https://apps.apple.com/us/app/reddit/id1064216828",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/release02/accounts/",
+    "name": "*",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/release02/accountData/",
+    "name": "*",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Caches/com.reddit.Reddit/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/com.reddit.Reddit/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.reddit.Reddit.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Strava Run Ride Swim",
+  "id": "426826309",
+  "store_url": "https://apps.apple.com/us/app/strava-run-ride-swim/id426826309",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Application",
+    "name": "Support/ Strava.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/ Strava.sqlite.error",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.strava.stravaride.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Twitter",
+  "id": "333903271",
+  "store_url": "https://apps.apple.com/us/app/twitter/id333903271",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/",
+    "name": "D o c u m e n ts / c om .a t e b i t s .t w e e tie. *",
+    "type": "Various"
+   },
+   {
+    "path": "/Documents/com.atebits.tweetie.",
+    "name": "app.acct.<Twitter_Username>",
+    "type": "Plist"
+   },
+   {
+    "path": "/Documents/com.atebits.tweetie.",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/Documents/com.atebits.tweetie.",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/com.atebits.Tweetie2/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/com.atebits.tweetie.",
+    "name": "<User_ID>-<User_Number>",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Caches/TIPImagePipeline/",
+    "name": "*",
+    "type": "PNG"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.atebits.Tweetie2.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/com.atebits.tweetie.scribe/",
+    "name": "Scribe.2.sqlite-sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "group.com.atebits.Tweetie2.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/TFSModelCache.1/<User_ID>/database/",
+    "name": "modelCache.sqlite3",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Tiktok",
+  "id": "835599320",
+  "store_url": "https://apps.apple.com/us/app/tiktok/id835599320",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "AwemeIM.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Documents/drafts/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Application",
+    "name": "Support/ChatFiles/ db.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/com.ibireme.yykit/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Heimdallr/",
+    "name": "heimdallr.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.zhiliaoapp.musically.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Caches/com.google.",
+    "name": "Profile.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/Caches/com.pinterest.",
+    "name": "*",
+    "type": "Various"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Amazon Shopping",
+  "id": "297606951",
+  "store_url": "https://apps.apple.com/us/app/amazon-shopping/id297606951",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Library/Caches/com.amazon.Amazon/",
+    "name": "Cache.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/com.amazon.Amazon/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/WebKit/NetworkCache/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.amazon.Amazon.plist",
+    "type": "Plist"
+   },
+   {
+    "path": "/Library/WebKit/WebsiteData/LocalStorage/",
+    "name": "https_www.amazon.com_0.localstorage",
+    "type": "SQLite"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Netflix",
+  "id": "363590051",
+  "store_url": "https://apps.apple.com/us/app/netflix/id363590051",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "store.sqlite",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/assetCache/",
+    "name": "*",
+    "type": "JPG"
+   },
+   {
+    "path": "/Library/Caches/br/ch/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Caches/com.netflix.Netflix/",
+    "name": "Cache.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Caches/com.netflix.Netflix/",
+    "name": "*",
+    "type": "Various"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.netflix.Netflix.plist",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Pinterest",
+  "id": "429047995",
+  "store_url": "https://apps.apple.com/us/app/pinterest/id429047995",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "activeUser<User_ID>",
+    "type": "Plist"
+   }
+  ]
+ },
+ {
+  "platform": "ios",
+  "name": "Google Translate",
+  "id": "414706506",
+  "store_url": "https://apps.apple.com/us/app/google-translate/id414706506",
+  "container": "/private/var/mobile/Containers/Data/Application/<APP_GUID>",
+  "files": [
+   {
+    "path": "/Documents/",
+    "name": "translate.db",
+    "type": "SQLite"
+   },
+   {
+    "path": "/Library/Preferences/",
+    "name": "com.google.Translate.plist",
+    "type": "Plist"
+   }
+  ]
+ }
+]

@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# App runtime / machine-specific (keep OUT of git)
+settings.json
+*.log
+setup.ok
+payload.zip
+uninstall.exe
+
+# Case data, evidence and anything decrypted — NEVER commit
+cases/
+output/
+app_jobs/
+*.db
+*_decrypted.*
+*keychain*.plist
+*passwords*.txt
+*.kmz
+*.kml
+
+# AI models / large downloads
+models/
+*.gguf
+*.bin
+*.pt
+*.onnx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PyInstaller / standalone build outputs (local only — do NOT commit the 90MB build)
+build/
+dist/
+.buildenv/
+*.flag
+build_log.txt
+*.zip
+
+# Exceptions: keep the shareable release + presentation zips (override *.zip above)
+!release/*.zip
+!presentation/*.zip
