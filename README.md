@@ -19,14 +19,13 @@ jobs → review every result (and every tool's HTML report) in a single place.
 A single Flask + pywebview desktop app (`dfir_aio/`) that drives a library of
 bundled and locatable open-source tools:
 
-- **Mobile:** iLEAPP / ALEAPP / RLEAPP / DLEAPP, Igor (bundled), GLEAPP media
+- **Mobile:** iLEAPP / ALEAPP / RLEAPP / DLEAPP, GLEAPP media
   triage, SpecTacular, **IWMSAN** (Meta AI / Ray-Ban glasses), **DYFYK**
   (iOS keychain decryptor).
 - **Computer / disk:** Sleuth Kit, Dissect, registry artifacts, encryption
   detection, Windows event logs (bundled python-evtx), BitLocker key search.
 - **Memory:** Volatility 3.
-- **Video / DVR:** **DFX** DVR Forensic Extractor (E01 carving) and Magnet
-  Video Hex Viewer.
+- **Video / DVR:** **DFX** BETA TESTING as of now DVR Forensic Extractor (E01 carving).
 - **Review in one place:** a unified artifact database per case, a global search
   across artifacts / messages / files / transcripts, a media gallery, and a
   **Tool reports** tab where every tool's HTML report opens for reference.
@@ -52,7 +51,7 @@ isn't running you'll see:
 
 That just means the model server isn't up. **Everything else works without it** —
 running tools, the artifact browser, global search, **Comparison Results**, the
-**IPED** and **AXIOM** ingests, cross-tool corroboration, Tool reports and the
+**IPED** and **AXIOM PORTABLE CASE** ingests, cross-tool corroboration, Tool reports and the
 media gallery need no model at all.
 
 To enable the AI features:
